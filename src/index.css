@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  
+  h1, h2, .font-serif-title {
+    font-family: 'Cinzel', serif;
+  }
+
+  .font-display {
+    font-family: 'Syne', sans-serif;
+  }
+}
+
+/* Custom Keyframe Animations */
+@keyframes cinematicZoom {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.animate-cinematic-zoom {
+  animation: cinematicZoom 35s ease-in-out infinite alternate;
+}
+
+.animate-shimmer {
+  animation: shimmer 2.5s infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+/* Glassmorphism & Light Card Utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  box-shadow: 0 20px 40px -15px rgba(11, 42, 89, 0.07);
+}
+
+.glass-panel-gold {
+  background: rgba(254, 243, 199, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(244, 180, 0, 0.35);
+}
+
+.glass-navbar {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+/* WhatsApp Pattern Background */
+.wa-chat-bg {
+  background-color: #efeae2;
+  background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Gold Gradient Text & Buttons */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #B8860B 0%, #D4AF37 50%, #F4B400 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-button-gradient {
+  background: linear-gradient(135deg, #F4B400 0%, #FAD02C 50%, #D4AF37 100%);
+  box-shadow: 0 10px 25px -8px rgba(244, 180, 0, 0.45);
+}
+
+.gold-button-gradient:hover {
+  background: linear-gradient(135deg, #FAD02C 0%, #FFDE6A 50%, #E2B313 100%);
+  box-shadow: 0 12px 28px -5px rgba(244, 180, 0, 0.6);
+}
+
+/* Steel Reflection Glow */
+.steel-border {
+  border-image: linear-to-r from(rgba(255,255,255,0.4), rgba(244,180,0,0.6), rgba(255,255,255,0.2)) 1;
+}
+

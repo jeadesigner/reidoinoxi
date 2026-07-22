@@ -1,0 +1,6 @@
+{
+  "name": "REI DO INOX",
+  "description": "Hero Banner premium e site de alto padrão para a REI DO INOX - Especialistas em guarda-corpos, corrimãos, escadas e soluções sob medida em aço inox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
