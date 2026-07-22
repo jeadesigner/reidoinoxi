@@ -171,10 +171,10 @@ export const FaqSection: React.FC = () => {
 
           <button
             onClick={handleAskOnWhatsApp}
-            className="px-4 py-2.5 rounded-lg bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-[11px] uppercase tracking-wider flex items-center gap-2 shadow-md shrink-0 transition-all hover:scale-[1.02] active:scale-[0.98]"
+            className="px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-xs uppercase tracking-wider flex items-center gap-2.5 shadow-lg shrink-0 transition-all hover:scale-105"
           >
-            <MessageSquare className="w-3.5 h-3.5 fill-white/20" />
-            <span>Pergunta no WhatsApp</span>
+            <MessageSquare className="w-4 h-4 fill-white/20" />
+            <span>Fazer Pergunta no WhatsApp</span>
           </button>
         </div>
 

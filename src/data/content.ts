@@ -3,6 +3,9 @@ import { ServiceItem, ProjectItem, Testimonial, GalleryItem, FaqItem } from '../
 export const HERO_IMAGE = '/src/assets/images/hero_architecture_inox_1784685475489.jpg';
 export const STAIRCASE_IMAGE = '/src/assets/images/inox_staircase_detail_1784685486832.jpg';
 export const POOL_BALCONY_IMAGE = '/src/assets/images/inox_pool_balcony_1784685497498.jpg';
+export const ELECTROPOLISHED_IMAGE = '/src/assets/images/inox_electropolished_mirror_1784728371783.jpg';
+export const LED_HANDRAIL_IMAGE = '/src/assets/images/inox_led_handrail_1784728385326.jpg';
+export const PVD_GOLD_IMAGE = '/src/assets/images/inox_pvd_gold_1784728399093.jpg';
 
 export const COMPANY_INFO = {
   name: 'REI DO INOX',
@@ -193,7 +196,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Polimento Espelhado Eletroquímico Cirúrgico',
     category: 'Acabamentos',
     tag: 'Reflexo Espelhado 100%',
-    image: 'https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=1000',
+    image: ELECTROPOLISHED_IMAGE,
     inoxType: 'Aço Inox AISI 316L Eletropolido',
     zoomDetail: 'Superfície ultralisa sem porosidades, com refletividade equivalente a espelho óptico.',
     description: 'O eletropolimento remove micro-imperfeições superficiais e enriquece a camada passiva de cromo, tornando o aço virtualmente imune à maresia agressiva e produtos químicos.'
@@ -203,7 +206,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Corrimão Anatômico NBR 9050 com LED Embutido',
     category: 'Iluminação & Perfis',
     tag: 'Automação & Acessibilidade',
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=1000',
+    image: LED_HANDRAIL_IMAGE,
     inoxType: 'Aço Inox AISI 304 Tubo Ø38mm',
     zoomDetail: 'Friso inferior rasgado a laser para alojar fita LED IP67 impermeável com difusor leitoso anticálculo.',
     description: 'Corrimão que une ergonomia exigida pelas normas de acessibilidade com iluminação indireta sutil embutida na própria tubulação de inox.'
@@ -213,7 +216,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Estrutura de Brise em Inox PVD Gold Titanium',
     category: 'Iluminação & Perfis',
     tag: 'Revestimento PVD de Luxo',
-    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=1000',
+    image: PVD_GOLD_IMAGE,
     inoxType: 'Aço Inox 316 PVD Titanium',
     zoomDetail: 'Deposição física de vapor de titânio (PVD) que confere tonalidade dourada permanente sem descascar.',
     description: 'Tecnologia de revestimento de alta dureza usada na alta relojoaria, aplicada em perfis e elementos de fachadas monumentais.'

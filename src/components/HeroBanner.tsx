@@ -118,9 +118,9 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenBudget }) => {
               href={`https://wa.me/${COMPANY_INFO.whatsappNumber}?text=Ol%C3%A1%21+Vim+pelo+site+REI+DO+INOX+e+gostaria+de+falar+com+um+especialista.`}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto flex items-center justify-center gap-2 px-5 py-2.5 sm:py-3 rounded-lg bg-white/10 hover:bg-white/20 text-white font-medium text-xs sm:text-sm border border-white/30 hover:border-white transition-all duration-300 backdrop-blur-md shadow-md"
+              className="w-full sm:w-auto flex items-center justify-center gap-3 px-8 py-4 sm:py-4.5 rounded-xl bg-white/5 hover:bg-white/15 text-white font-semibold text-sm sm:text-base border border-white/30 hover:border-white transition-all duration-300 backdrop-blur-md hover:scale-[1.02] active:scale-[0.98] shadow-lg"
             >
-              <MessageSquare className="w-4 h-4 text-[#25D366]" />
+              <MessageSquare className="w-5 h-5 text-[#25D366]" />
               <span>Falar no WhatsApp</span>
             </a>
           </motion.div>

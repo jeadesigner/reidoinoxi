@@ -10,7 +10,6 @@ import { FaqSection } from './components/FaqSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { BudgetModal } from './components/BudgetModal';
-import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 
 export default function App() {
   const [isBudgetOpen, setIsBudgetOpen] = useState(false);
@@ -34,9 +33,6 @@ export default function App() {
 
       {/* Footer */}
       <Footer />
-
-      {/* Floating WhatsApp Button */}
-      <FloatingWhatsApp />
 
       {/* Interactive Quotation / Budget Calculator Modal */}
       <BudgetModal

@@ -95,11 +95,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBudget }) => {
 
               <button
                 onClick={onOpenBudget}
-                className="relative group overflow-hidden rounded-lg px-3.5 py-1.5 gold-button-gradient text-[#0B2A59] font-extrabold text-[11px] uppercase tracking-wider transition-all duration-300 hover:scale-[1.02] active:scale-[0.98]"
+                className="relative group overflow-hidden rounded-xl px-5 py-2.5 gold-button-gradient text-[#0B2A59] font-extrabold text-xs uppercase tracking-wider transition-all duration-300 hover:scale-[1.02] active:scale-[0.98]"
               >
-                <span className="relative z-10 flex items-center gap-1">
+                <span className="relative z-10 flex items-center gap-1.5">
                   Orçamento WhatsApp
-                  <ChevronRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                  <ChevronRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
                 </span>
               </button>
             </div>

@@ -113,16 +113,16 @@ export const ContactSection: React.FC = () => {
               href={`https://wa.me/${COMPANY_INFO.whatsappNumber}?text=Ol%C3%A1%21+Gostaria+de+um+atendimento+direto.`}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-[#DCF8C6] rounded-xl p-3.5 border border-[#25D366]/40 flex items-center justify-between group hover:border-[#25D366] transition-all shadow-sm"
+              className="bg-[#DCF8C6] rounded-2xl p-5 border border-[#25D366]/40 flex items-center justify-between group hover:border-[#25D366] transition-all shadow-md"
             >
-              <div className="flex items-center gap-2.5">
-                <MessageSquare className="w-5 h-5 text-[#075E54]" />
+              <div className="flex items-center gap-3">
+                <MessageSquare className="w-6 h-6 text-[#075E54]" />
                 <div>
-                  <div className="text-xs font-bold text-[#075E54]">Atendimento WhatsApp</div>
-                  <div className="text-[11px] text-slate-700">Resposta em ~15 minutos</div>
+                  <div className="text-sm font-bold text-[#075E54]">Atendimento Imediato via WhatsApp</div>
+                  <div className="text-xs text-slate-700">Resposta rápida em até 15 minutos</div>
                 </div>
               </div>
-              <span className="text-[11px] font-bold text-[#075E54] uppercase tracking-wider group-hover:translate-x-1 transition-transform">
+              <span className="text-xs font-bold text-[#075E54] uppercase tracking-wider group-hover:translate-x-1 transition-transform">
                 Iniciar →
               </span>
             </a>
